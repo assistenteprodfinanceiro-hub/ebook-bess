@@ -1,0 +1,243 @@
+/* Contenido en español */
+window.BESS = window.BESS || {};
+window.BESS.es = {
+  htmlLang: "es", locale: "es-ES", name: "Español",
+  meta: { title: "E-book BESS · Sistemas de Almacenamiento de Energía · Amara Net Zero Brasil", desc: "E-book interactivo sobre Sistemas de Almacenamiento de Energía en Baterías (BESS), de Amara Net Zero Brasil." },
+  ui: {
+    skip: "Ir al contenido", menu: "Menú", menuOpen: "Abrir menú lateral", menuClose: "Cerrar menú lateral", contents: "Capítulos",
+    searchPh: "Buscar en el e-book", searchLabel: "Buscar en el e-book", clear: "Borrar", clearLabel: "Borrar búsqueda",
+    resCount: "{n} resultados", resOne: "1 resultado", resFor: "Resultados para “{q}”", none: "Ningún resultado para “{q}”. Pruebe con otro término.",
+    minChars: "Escriba al menos 2 letras.", resMore: "Se muestran los primeros {n} resultados. Afine la búsqueda para ver otros.",
+    pdf: "Descargar PDF", pdfTitle: "Descargar el e-book en PDF (español)", share: "Compartir", copied: "Enlace copiado", shareTitle: "E-book BESS · Amara Net Zero Brasil",
+    pending: "Enlace aún no definido.", top: "Volver al inicio", fontMinus: "Reducir fuente", fontPlus: "Aumentar fuente", fontReset: "Tamaño de fuente predeterminado", fontLabel: "Fuente",
+    contrast: "Alto contraste", lang: "Idioma", more: "Más opciones", prev: "Capítulo anterior", next: "Capítulo siguiente", progress: "Progreso de lectura",
+    chapter: "Capítulo", read: "Leer capítulo", start: "Inicio", sources: "Fuente", inChapter: "en",
+    hotspotHint: "Seleccione un componente para ubicarlo en el equipo.",
+    chart: "Gráfico", map: "Mapa", table: "Tabla", approx: "Valores aproximados, leídos del gráfico del e-book.", schematic: "Esquema ilustrativo, sin valores numéricos.",
+    reduced: "Con BESS", conventional: "Convencional", year: "Año", of: "de", showAll: "Todos", filterBy: "Filtrar por escenario", selectClient: "Cliente", scenario: "Escenario",
+    calcNote: "Calculadora ilustrativa: ingrese sus propios valores.", calcCharged: "Energía cargada (kWh)", calcDischarged: "Energía descargada (kWh)", calcResult: "RTE", calcEmpty: "Ingrese los dos valores", calcInvalid: "La energía descargada no puede ser mayor que la cargada.",
+    scan: "Escanee el código QR o", clickHere: "haga clic aquí", hours: "h", min: "min", loadChart: "Curva de carga a lo largo del día",
+    tapNote: "Toque o pase el cursor sobre los puntos.", printing: "Preparando…", footer: "Amara Net Zero Brasil · 2026", site: "amaranzero.com.br"
+  },
+  hero: {
+    tag: "E-BOOK", t1: "Sistemas de", t2: "Almacenamiento", t3: "de Energía",
+    sub: "La guía de Amara Net Zero Brasil para quien quiere entender, vender e implantar BESS.",
+    cta1: "Comenzar a leer", cta2: "Descargar PDF",
+    tiles: [
+      { v: "90%", l: "caída del costo de las baterías de ion-litio en la última década" },
+      { v: "US$ 115", l: "por kWh: precio medio de las baterías en 2024" },
+      { v: "+450 GWh", l: "de nuevas instalaciones proyectadas en el mundo para 2026" },
+      { v: "72 GWh", l: "de capacidad estimada en Brasil hasta 2034" }
+    ],
+    stamp: "Amara Net Zero Brasil · 2026"
+  },
+  idx: {
+    title: "Índice de Contenidos", sum: "Lo que encontrará en este e-book.",
+    lead: "Sistemas de Almacenamiento de Energía, por Amara Net Zero Brasil. Cada capítulo puede leerse de forma independiente: elija un tema a continuación o desplácese por la página.",
+    items: [
+      { t: "Sobre Nosotros", s: ["Misión, Visión y Valores", "Presencia Nacional", "Presencia Internacional"] },
+      { t: "Introducción", s: ["¿Qué es BESS?", "Mitigación de la Intermitencia", "Confiabilidad y Resiliencia", "Optimización operativa"] },
+      { t: "Componentes de un BESS", s: ["Módulos de Batería", "BMS", "PCS", "EMS", "Sistema de Control Térmico", "Contenedor/Gabinete"] },
+      { t: "Contexto de Mercado", s: ["BESS en el Mundo y en Brasil: ¿Dónde Estamos y Hacia Dónde Vamos?", "Brasil: El Caldero de Oportunidades para BESS"] },
+      { t: "Tarifas de Energía", s: ["Grupos Tarifarios", "Horario Punta x Horario Fuera de Punta", "A4 Verde", "A4 Azul", "¿Cómo generar ahorro con BESS?"] },
+      { t: "Tipos de Aplicación", s: ["Time Shifting (Load shifting): Energía en el Momento Justo", "Peak Shaving – Recortando los Picos de Demanda", "Backup: Seguridad Energética", "Sustitución del Generador Diésel / Off-grid", "Inversión de flujo / Zerogrid: Operando sin Exportar a la Red", "Cliente x Escenario"] },
+      { t: "Parámetros Técnicos", s: ["SoC (State of Charge)", "DoD (Depth of Discharge)", "SoH (State of Health)", "BOL (Begin of Life)", "EOL (End of Life)", "Ciclos de vida", "C-Rate", "RTE (Round Trip Efficiency)"] },
+      { t: "Red BESS", s: ["Introducción", "Pilares del Ecosistema BESS"] },
+      { t: "Portafolio", s: ["Conozca las Soluciones"] }
+    ]
+  },
+  sobre: {
+    title: "Sobre Nosotros", sum: "Quiénes somos, qué nos mueve y dónde actuamos.",
+    lead: "Somos una empresa con amplia experiencia en energía sostenible, fuertemente comprometida con la Transición Energética. Concentramos nuestra actividad en sus principales ejes:",
+    axes: [
+      { t: "Energías Renovables", d: "Apostamos por las energías renovables como uno de los pilares de la Transición Energética.", tags: ["Solar", "Eólica", "Hidráulica"] },
+      { t: "Electrificación", d: "La eficiencia de las redes eléctricas, como “sistema circulatorio” de la energía, es fundamental para alcanzar los objetivos de descarbonización a nivel mundial.", tags: ["Redes inteligentes", "Telecomunicaciones / Digitalización", "Movilidad eléctrica", "Cero emisiones", "Eficiencia energética"] },
+      { t: "Servicios para la Transición Energética", d: "Nuestro conocimiento en logística internacional y gestión de inventario de materiales para instalaciones renovables de energía solar, eólica y de telecomunicaciones nos convierte en un aliado estratégico con una solución global.", tags: [] }
+    ],
+    photoAlts: ["Técnicos sobre una planta solar", "Torre de transmisión de energía en campo abierto", "Muelles de un centro de distribución"],
+    mvvT: "Misión, Visión y Valores",
+    mvvP: "Nos mueve un fuerte compromiso con la Transición Energética y una firme voluntad de evolucionar constantemente para ser el colaborador estratégico ideal en proyectos relacionados, ayudando así a trazar el rumbo hacia un mundo ambientalmente neutro en emisiones en 2050.",
+    mission: { k: "Misión", q: "Nuestra misión es conducir la transición energética para alcanzar un mundo sostenible.", a: "Beyond products & services" },
+    vision: { k: "Visión", q: "Nuestra visión es alcanzar un mundo con emisiones netas cero, NetZero, para las generaciones futuras.", a: "NextGen" },
+    valuesP: "Nuestros valores: son los principios que rigen la misión, la visión y el compromiso de la empresa con los empleados, los accionistas, los clientes y la sociedad en general. Los valores son la base de nuestra cultura corporativa:",
+    values: ["Creatividad", "Respeto al medio ambiente", "Empatía", "Agilidad", "Trabajo en equipo", "Integridad", "Fiabilidad"],
+    natT: "Presencia Nacional",
+    natP: ["Con más de 26 años de historia en Brasil, contamos con un equipo de 950 colaboradores y una amplia infraestructura logística, que incluye 300.000 m² de almacenes, 15 Centros de Distribución In House y 3 CD Renovables propios (BA, SP y RN).", "Además, nuestra presencia en 13 estados nos proporciona un conocimiento profundo de cada mercado, lo que nos permite ofrecer servicios de alta calidad y seguridad."],
+    natStats: [["+26", "años de historia en Brasil"], ["950", "colaboradores"], ["300.000 m²", "de almacenes"], ["15", "Centros de Distribución In House"], ["3", "CD Renovables propios (BA, SP y RN)"], ["13", "estados"]],
+    sites: ["CD Feira de Santana - BA", "CD Cajamar - SP", "CD São José do Mipibú - RN", "Oficina Central - Salvador", "Oficina - Recife", "Oficina - Barueri"],
+    siteAlts: ["Vista aérea del CD de Feira de Santana", "Vista aérea del CD de Cajamar", "Fachada del CD de São José do Mipibú", "Edificio de la oficina central en Salvador", "Edificio de la oficina en Recife", "Edificio de la oficina en Barueri"],
+    intT: "Presencia Internacional",
+    intP: "Nuestra presencia en 11 países nos permite responder a los proyectos nacionales e internacionales de nuestros clientes. Esta experiencia global también nos permite tener un conocimiento profundo de cada mercado, ofreciendo un servicio de mayor calidad y seguridad, sin aumentar los costos.",
+    intStats: [["+2.200", "Colaboradores en todo el mundo"], ["+555.000 m²", "de almacenamiento en 11 países"], ["+68 años", "De experiencia internacional"]],
+    mapAlt: "Mapamundi con la presencia de Amara Net Zero"
+  },
+  intro: {
+    title: "Introducción", sum: "Qué es un BESS y por qué cambia la operación de energía.",
+    lead: "Un Sistema de Almacenamiento de Energía en Baterías (BESS) es una solución tecnológica que almacena energía eléctrica para su uso posterior.",
+    whatT: "¿Qué es BESS?",
+    what: ["BESS (Battery Energy Storage System) es un sistema que almacena energía eléctrica para usarla en el momento más estratégico. Funciona como un banco de energía: se carga cuando hay exceso de generación o cuando la tarifa es baja, y se descarga cuando la demanda es alta o el costo es mayor.", "Esta capacidad de desplazar la energía en el tiempo resuelve uno de los mayores desafíos del sector eléctrico moderno, especialmente ante el crecimiento acelerado de las fuentes renovables intermitentes, como la solar y la eólica.", "Con BESS, la flexibilidad y la eficiencia dejan de ser conceptos abstractos y se convierten en resultados concretos en la operación."],
+    cards: [
+      { t: "Integración con renovables", d: "El BESS estabiliza fuentes como la solar y la eólica, almacenando el excedente de energía generado en períodos de alta producción y liberándolo cuando la generación es baja o la demanda es alta.", ex: "Ejemplo: almacenar energía solar durante el día para usarla por la noche." },
+      { t: "Confiabilidad y Seguridad", d: "El BESS puede actuar como respaldo (backup) ante fallas de la red, picos de demanda inesperados o eventos climáticos extremos, elevando significativamente la confiabilidad del sistema eléctrico.", ex: "Ejemplo: evitar apagones en hospitales." },
+      { t: "Gestión inteligente de costos", d: "Permite atender picos de consumo sin activar fuentes caras y contaminantes, como las termoeléctricas, reduciendo los costos operativos y la huella de carbono.", ex: "" }
+    ],
+    photoAlts: ["Campo de baterías de almacenamiento junto a una subestación", "Edificio con paneles solares en la fachada", "Contenedor de almacenamiento con turbinas eólicas al fondo"]
+  },
+  comp: {
+    title: "Componentes de un BESS", sum: "Los seis elementos que forman un sistema de almacenamiento.",
+    lead: "Componentes de un Sistema BESS:",
+    items: [
+      { t: "Módulos de Batería", d: "Unidades de almacenamiento químico de energía, compuestas por celdas de ion-litio (como LFP). La química se elige según la aplicación, equilibrando densidad energética, vida útil, seguridad y costo." },
+      { t: "BMS (Sistema de Gestión de Baterías)", d: "El “cerebro” de las baterías. Monitorea tensión, corriente, temperatura y estado de carga, garantizando una operación segura y prolongando la vida útil del sistema." },
+      { t: "PCS (Sistema de Conversión de Potencia)", d: "Convierte la energía entre la corriente continua (CC) de las baterías y la corriente alterna (CA) de la red, controlando el flujo de carga y descarga del sistema." },
+      { t: "EMS (Sistema de Gestión de Energía)", d: "El “maestro” del BESS. Coordina todos los subsistemas, optimiza la operación e integra el almacenamiento a la red eléctrica y a otras fuentes de energía." },
+      { t: "Sistema de Control Térmico", d: "Mantiene la temperatura ideal de las baterías mediante refrigeración o calefacción, asegurando seguridad, desempeño y longevidad." },
+      { t: "Contenedor/Gabinete", d: "Estructura modular que aloja todos los componentes y facilita el transporte, la instalación y la escalabilidad del sistema." }
+    ],
+    rackAlt: "Gabinete de un sistema BESS con los componentes numerados"
+  },
+  mercado: {
+    title: "Contexto de Mercado", sum: "Caída de costos, crecimiento global y el potencial de Brasil.",
+    lead: "La viabilidad económica de los Sistemas de Almacenamiento de Energía en Baterías (BESS) ha sido impulsada de forma significativa por la fuerte caída de los precios de las baterías, un fenómeno que redefinió el panorama del sector energético global.",
+    p1: "En la última década, el costo de los equipos de almacenamiento de energía, en particular las baterías de ion-litio y, más específicamente, las de Litio Hierro Fosfato (LFP), se desplomó cerca de un 90%. En 2024, los precios de las baterías de iones de litio registraron una caída del 20%, alcanzando un promedio de US$ 115/kWh. Esta reducción sin precedentes hizo que los BESS no solo sean competitivos, sino que, en muchos casos, resulten más económicos que las alternativas tradicionales de generación y gestión de energía.",
+    chartT: "Precios de baterías Li-ion a lo largo de los años (Battery Pack, USD/kWh)",
+    chartNote: "Valores aproximados, leídos del gráfico del e-book. Para 2024, el texto informa el promedio de US$ 115/kWh.",
+    chartAlt: "Gráfico de líneas con la caída del precio de las baterías de ion-litio entre 2010 y 2024",
+    unit: "USD/kWh",
+    p2: "Paralelamente a la reducción de costos, el sector de las baterías vive una efervescente innovación tecnológica, con la aparición de nuevas químicas y diseños que prometen revolucionar aún más el almacenamiento de energía. Estas innovaciones buscan no solo mejorar la seguridad y la densidad energética, sino también ampliar la durabilidad y la eficiencia de los sistemas.",
+    worldT: "BESS en el Mundo y en Brasil: ¿Dónde Estamos y Hacia Dónde Vamos?",
+    world: ["En el mundo, la capacidad de almacenamiento de energía con baterías sigue creciendo de forma exponencial, con nuevas instalaciones estimadas en cerca de 315 GWh en 2025 y proyecciones superiores a 450 GWh en 2026.", "Países como EE. UU., China y la Unión Europea lideran las inversiones en este sector, impulsados por sus ambiciosas metas de transición energética y por la búsqueda de mayor resiliencia eléctrica. Este movimiento global refleja el reconocimiento de la importancia estratégica de los BESS para la estabilidad y la sostenibilidad de las redes eléctricas modernas."],
+    worldStats: [["315 GWh", "de nuevas instalaciones estimadas en 2025"], ["+450 GWh", "proyectados para 2026"]],
+    barsT: "Capacidad de BESS Instalada por País (GWh) 2024",
+    countries: ["China", "EE. UU.", "Reino Unido", "Australia", "Chile", "Italia", "Irlanda", "Arabia Saudita", "Sudáfrica", "Corea del Sur", "Brasil"],
+    srcLabel: "Fuente",
+    mapAlt: "Mapamundi con los países destacados",
+    brT: "Brasil: El Caldero de Oportunidades para BESS",
+    br: ["Brasil, aunque todavía en una etapa inicial de desarrollo en este segmento, presenta un potencial expresivo para la adopción y expansión de los BESS. Las estimaciones indican que el país podría alcanzar cerca de 72 GWh de capacidad instalada hasta 2034, lo que representaría inversiones del orden de R$ 80 mil millones.", "La demanda de sistemas BESS en Brasil creció un 89% en 2024 y debería movilizar R$ 22,5 mil millones hasta 2030. El país acumuló 0,685 GWh de capacidad instalada en 2024, con un 70% de los sistemas atendiendo a áreas aisladas, lo que evidencia la versatilidad y la necesidad de esta tecnología en distintos contextos."],
+    brStats: [["72 GWh", "de capacidad instalada estimada hasta 2034"], ["R$ 80 mil millones", "en inversiones estimadas"], ["+89%", "de crecimiento de la demanda en 2024"], ["R$ 22,5 mil millones", "a movilizar hasta 2030"], ["0,685 GWh", "de capacidad instalada en 2024"], ["70%", "de los sistemas atendiendo a áreas aisladas"]],
+    brMapAlt: "Mapa de Brasil con bloques de almacenamiento por estado",
+    illus: "*Imagen meramente ilustrativa.",
+    factorsP: "El momento actual es propicio para invertir en BESS en Brasil, justificado por diversos factores que crean un entorno de oportunidades sin precedentes.",
+    factors: [
+      { t: "Metas Globales de Descarbonización", d: "Presión internacional por alternativas energéticas limpias." },
+      { t: "Reducción Acelerada de Costos", d: "Caída continua de los costos de las baterías." },
+      { t: "Dificultades en la Generación de Energía", d: "Limitaciones como curtailment, inversión de flujo, zero export, etc." },
+      { t: "Innovación Continua", d: "BESS cada vez más eficientes y accesibles." },
+      { t: "Aumento de las Tarifas de Energía", d: "El alza del costo de la energía acelera el payback del sistema con la implantación del BESS." },
+      { t: "Horario Punta y Fuera de Punta", d: "La diferencia tarifaria entre los horarios crea una oportunidad real de ahorro." }
+    ],
+    factorAlts: ["Globo de vidrio sobre musgo", "Monedas apiladas que forman la palabra COST", "Íconos de tecnología sobre un fondo oscuro", "Líneas de transmisión al atardecer", "Persona con una bombilla frente a una computadora portátil", "Reloj en primer plano"]
+  },
+  tarifas: {
+    title: "Tarifas de Energía", sum: "Grupos tarifarios, horarios punta y dónde está el ahorro.",
+    lead: "La regulación tarifaria del sector eléctrico brasileño, establecida por la ANEEL, segmenta a los consumidores en Grupo A (alta tensión) y Grupo B (baja tensión), cada uno con modalidades tarifarias específicas que impactan directamente la viabilidad económica de los proyectos de almacenamiento de energía.",
+    groupsT: "Grupos Tarifarios",
+    tA: "Grupo A", tAd: "Consumidores atendidos en MT y AT (> 2,3 kV)",
+    rowsA: [["A1", "Para el nivel de tensión de 230 kV o más;"], ["A2", "Para el nivel de tensión de 88 a 138 kV;"], ["A3", "Para el nivel de tensión de 69 kV;"], ["A3a", "Para el nivel de tensión de 30 a 44 kV;"], ["A4", "Para el nivel de tensión de 2,3 a 25 kV;"], ["AS", "Para sistema subterráneo."]],
+    tB: "Grupo B", tBd: "Consumidores atendidos en BT (< 2,3 kV)",
+    rowsB: [["B1", "Residencial y residencial de bajos ingresos;"], ["B2", "Rural y cooperativa de electrificación rural;"], ["B3", "Demás clases;"], ["B4", "Alumbrado público."]],
+    colSub: "Subgrupo", colDesc: "Descripción",
+    hpT: "Horario Punta x Horario Fuera de Punta",
+    hpP: "La tarifa de energía eléctrica en Brasil no es uniforme a lo largo del día para algunos grupos de consumidores. Para reflejar los distintos niveles de demanda sobre el sistema eléctrico, la ANEEL establece dos períodos de tarificación: el horario punta (HP) y el horario fuera de punta (HFP).",
+    hp: { t: "Horario Punta (HP)", d: "Corresponde al intervalo con la tarifa más elevada. Abarca 3 horas consecutivas por día, cuando la demanda del sistema es mayor, generalmente entre las 18 h y las 21 h o entre las 17 h y las 20 h, según la curva de carga definida por cada distribuidora. Este período no se considera los sábados, domingos ni feriados nacionales." },
+    hfp: { t: "Horario Fuera de Punta (HFP)", d: "Comprende todas las demás horas del día, es decir, los períodos que no corresponden a los horarios punta e intermedio." },
+    hpCtl: "Ventana de la punta", hpOpt: ["18 h a 21 h", "17 h a 20 h"], hpLegendHP: "Horario punta", hpLegendHFP: "Horario fuera de punta", hpNote: "Ventana definida por cada distribuidora.",
+    a4P: "Los sistemas de almacenamiento de energía en baterías (BESS) tienen una relación directa y estratégica con las tarifas del Grupo A, especialmente en las modalidades A4 Verde y, en algunos casos, A4 Azul, ampliamente utilizadas por consumidores conectados en media tensión.",
+    verde: { t: "A4 Verde", d: "Tiene una única tarifa de demanda, independiente del horario. El diferencial está en el consumo: la energía utilizada en horario punta tiene un valor significativamente más alto que en horario fuera de punta." },
+    azul: { t: "A4 Azul", d: "Tiene tarifas de demanda distintas para el horario punta y fuera de punta, además de la diferenciación también en el consumo. Ofrece más flexibilidad para operaciones que logran gestionar su demanda de forma estratégica." },
+    cmpK: ["Demanda", "Consumo"],
+    cmpV: [["Una única tarifa, independiente del horario.", "Tarifas distintas para el horario punta y fuera de punta."], ["Energía en horario punta con un valor significativamente más alto que fuera de punta.", "También hay diferenciación en el consumo."]],
+    verdeAlt: "Gráfico de la tarifa A4 Verde con la demanda a lo largo del día",
+    econT: "¿Cómo generar ahorro con BESS?",
+    econP: "Almacene energía en el horario fuera de punta (tarifa reducida) y utilícela durante la punta.",
+    econR: "El resultado es doble:", econItems: ["Reducción de la demanda registrada", "Eliminación del consumo en el período más caro"], econEnd: "Ahorro real, todos los meses.",
+    mapCap: "Diferencia HP-HFP A4 Verde (R$/kWh)", mapAlt: "Mapa de Brasil con la diferencia de tarifa entre punta y fuera de punta en la modalidad A4 Verde", legendAlt: "Escala de colores de la diferencia HP-HFP, de 0,5 a 3,5 R$/kWh"
+  },
+  aplic: {
+    title: "Tipos de Aplicación", sum: "Seis maneras de poner el almacenamiento a trabajar.",
+    lead: "Es importante destacar que el almacenamiento de energía, por sí solo, permite diversas aplicaciones en diferentes escenarios.",
+    intro: ["¿Y si pudiera elegir cuándo consumir energía?", "Los sistemas de almacenamiento eliminan la obligación de consumir de forma instantánea.", "La energía generada —o comprada— queda guardada hasta el momento más estratégico: cuando la tarifa es más alta, cuando la demanda se dispara o cuando la red falla."],
+    mainT: "Son varias las aplicaciones. Conozca las principales:",
+    mains: ["Time shifting", "Peak shaving", "Sustitución de generador diésel / off grid", "Backup", "Inversión de flujo / zero grid"],
+    photoAlt: "Campo de contenedores de baterías",
+    tsT: "Time Shifting: Energía en el Momento Justo",
+    ts: ["El concepto de time shifting (también conocido como load shifting o arbitraje de energía) es, en términos generales, el desplazamiento del uso de la energía a otro horario, según convenga.", "Ideal para consumidores del Grupo A, que operan con tarifas diferenciadas entre los horarios punta y fuera de punta, una diferencia que puede llegar a 3, 5 o incluso 8 veces según la distribuidora.", "La estrategia es simple: cargar las baterías en el horario fuera de punta, cuando la energía es más barata, y descargarlas durante la punta, cuando el costo del kWh se dispara. Así, usted atiende su demanda interna sin necesidad de comprar energía a la distribuidora en el momento más caro del día."],
+    tsStats: [["3×, 5× u 8×", "diferencia posible entre la tarifa de punta y la de fuera de punta, según la distribuidora"]],
+    tsWorkdays: "Días hábiles", tsPeak: "Punta", tsOff: "Fuera de punta", tsCharge: "Cargar el BESS", tsDischarge: "Descargar el BESS",
+    tsSteps: [["Fuera de Punta →", "el BESS carga energía."], ["Horario Punta →", "el BESS descarga energía para el consumo."], ["Resultado →", "reducción significativa de los costos de energía eléctrica."]],
+    tsToggleA: "Convencional", tsToggleB: "Con BESS", tsCapA: "Convencional: el consumo de la punta se compra a la distribuidora al costo más alto ($$$).", tsCapB: "Con BESS: carga fuera de la punta y descarga en la punta, sin comprar energía en el momento más caro.",
+    psT: "Peak Shaving – Recortando los Picos de Demanda",
+    ps: ["La solución permite suavizar los picos de energía que ocurren en períodos breves, garantizando que no se supere la demanda contratada y evitando costos adicionales en la factura de energía.", "Carga en horarios de baja demanda y descarga en los momentos de pico. Ideal para operaciones con equipos que generan alta demanda durante períodos cortos, como el arranque de motores o de máquinas en horarios específicos, evitando que esos picos encarezcan la factura.", "El motivo de utilizar esta solución es, a corto plazo, evitar el pago de multas por exceder la demanda y, a mediano plazo, evitar tener que aumentar el valor en kW de la demanda contratada en la unidad consumidora."],
+    psContract: "Demanda contratada", psMax: "Máximo", psBESS: "BESS", psToggleA: "Sin BESS", psToggleB: "Con BESS",
+    psCapA: "Sin BESS: el pico supera la demanda contratada.", psCapB: "Con BESS: el sistema suministra la potencia excedente y la demanda queda dentro de lo contratado.",
+    psSteps: [["Monitorea continuamente la demanda de la instalación."], ["Cuando ocurre un pico por encima de lo contratado, el sistema entra en acción."], ["Suministra la potencia excedente, evitando que se supere la demanda."], ["Protege contra penalizaciones por exceso de demanda."]],
+    bkT: "Backup: Seguridad Energética",
+    bk: ["Los sistemas de respaldo (backup) son más sencillos de entender y, básicamente, consisten en suministrar energía eléctrica en los momentos de falta de suministro y/u oscilaciones por parte de la distribuidora.", "Energía garantizada incluso cuando la red falla. Ideal para hospitales, industrias, mercados, restaurantes y cualquier operación en la que un corte de energía represente riesgo o pérdida financiera. La integración con un sistema fotovoltaico amplía aún más la autonomía del backup.", "Muchos de ellos buscan soluciones con generador diésel para atender estas situaciones, pero los sistemas de almacenamiento con baterías pueden ser una excelente alternativa desde el punto de vista económico y ambiental."],
+    bkPoints: ["Suministro de energía ante fallas de la red.", "Crítico para sectores como hospitales y centros de datos.", "Alternativa más limpia y económica."],
+    ogT: "Sustitución del Generador Diésel / Off-grid",
+    og: ["Las unidades consumidoras aisladas —sin acceso o con suministro precario de la distribuidora— suelen depender de generadores diésel. Es el caso de propiedades rurales, sistemas de riego y operaciones en zonas remotas.", "¿El problema? El diésel significa costo elevado, logística compleja y una huella ambiental significativa.", "La solución es integrar energía solar, almacenamiento en baterías y el generador existente en un sistema híbrido inteligente. El diésel pasa a actuar solo como respaldo en emergencias, mientras que la energía fotovoltaica y la batería asumen la operación diaria."],
+    ogGainsT: "Los beneficios son inmediatos:",
+    ogGains: ["Reducción significativa del consumo de combustible;", "Fin del transporte frecuente de combustible a lugares de difícil acceso;", "Menor costo operativo y de mantenimiento;", "Energía limpia que agrega valor al producto final."],
+    ogAgro: "Para el agronegocio, este diferencial va más allá del ahorro: los productos generados con energía renovable ganan competitividad en mercados cada vez más exigentes en materia de sostenibilidad.",
+    ogAlt: "Ilustración de una finca con paneles solares y un BESS",
+    zgT: "Inversión de flujo / Zerogrid: Operando sin Exportar a la Red",
+    zgP: "En los últimos meses, un obstáculo se ha vuelto común: distribuidoras que alegan curtailment o inversión de flujo en el momento de la solicitud de acceso para nuevas plantas fotovoltaicas, limitando o incluso inviabilizando proyectos.",
+    zgTabs: ["El obstáculo", "Zerogrid", "Con BESS"],
+    zgText: ["En algunos casos, la distribuidora impide la instalación de nuevas plantas FV por falta de carga para absorber la energía en la región.", "En estas situaciones, el zerogrid evita la exportación, atendiendo solo el consumo instantáneo de la unidad y limitando la generación de energía.", "Con el BESS, en cambio, el excedente antes desperdiciado pasa a almacenarse para su uso posterior, aumentando la eficiencia del sistema y garantizando energía de respaldo ante fallas de la red."],
+    zgLabels: { gen: "Generación FV", load: "Consumo", grid: "Red", bat: "Batería", surplus: "Excedente", blocked: "Sin exportación", stored: "Almacenado" },
+    ccT: "Cliente x Escenario",
+    ccP: "Seleccione un escenario para ver qué perfiles de cliente atiende.",
+    clients: [
+      { k: "agro", t: "Agro", s: ["diesel", "rede"] },
+      { k: "ind", t: "Industria/Servicios", s: ["rede", "qualidade", "ts", "zero", "frota"] },
+      { k: "mob", t: "Movilidad", s: [], extra: ["Comercio", "Transporte público", "Puntos de recarga"] },
+      { k: "util", t: "Utilities", s: ["anc", "rede"] }
+    ],
+    scenarios: { diesel: "Reducción de Diésel (Off-Grid)", rede: "Problema de Infraestructura de red", qualidade: "Calidad de Energía", ts: "Time Shifting", zero: "Solar ZeroGrid/Autoproducción", frota: "Cargador de flota eléctrica", anc: "Servicios Complementarios" },
+    clientAlts: { agro: "Tractor en el campo al amanecer", ind: "Trabajador en una industria metalúrgica", mob: "Vehículo eléctrico en carga", util: "Íconos de viviendas y servicios sobre fondo azul" }
+  },
+  param: {
+    title: "Parámetros Técnicos", sum: "Los indicadores para comparar y elegir un sistema.",
+    lead: "¿Cómo evaluar un sistema BESS?",
+    p: ["No todas las baterías son iguales, y elegir el sistema correcto exige comprender los indicadores que definen su desempeño, durabilidad y retorno financiero.", "Conocer estas métricas es esencial para comparar soluciones y tomar decisiones seguras."],
+    defs: [
+      { t: "SoC", e: "State of Charge", d: "Nivel actual de energía almacenada (%)." },
+      { t: "DoD", e: "Depth of Discharge", d: "Porcentaje de la capacidad total de energía almacenada que puede utilizarse (%)." },
+      { t: "SoH", e: "State of Health", d: "Relación entre la carga máxima de la batería y su capacidad nominal." },
+      { t: "BOL", e: "Begin of Life", d: "Capacidad de almacenamiento al inicio de la vida útil." },
+      { t: "EOL", e: "End of Life", d: "Capacidad de almacenamiento al final de la vida útil." },
+      { t: "Ciclos de vida", e: "", d: "Número total de ciclos de carga/descarga hasta el EOL." }
+    ],
+    crT: "C-Rate",
+    crP: "El C-rate indica la velocidad de carga o descarga de una batería en relación con su capacidad nominal:",
+    crFormulaL: "C-rate", crFormulaN: "Potencia máxima instantánea", crFormulaD: "Energía almacenada (kWh)",
+    crEx: "Ejemplo: una tasa de 0,25C indica una carga/descarga completa de 4 horas.",
+    crAxisX: "Tiempo", crAxisY: "Carga de la batería", crFull: "carga/descarga completa en", crPick: "Tasa",
+    rteT: "RTE (Round Trip Efficiency)",
+    rteP: "Representa la eficiencia del ciclo completo de carga y descarga, incluidas todas las pérdidas internas y las conversiones CC/CA.",
+    rteL: "RTE(%)", rteN: "Energía Descargada", rteD: "Energía Cargada"
+  },
+  rede: {
+    title: "Red BESS", sum: "El ecosistema que conecta integradores, fabricantes y clientes.",
+    lead: "El futuro de la energía para su empresa: revolucione su energía, reduzca costos, garantice estabilidad y lidere la sostenibilidad con Sistemas de Almacenamiento de Energía en Baterías (BESS).",
+    p: ["La Red BESS Net Zero se posiciona como una plataforma de aceleración del mercado de almacenamiento de energía, conectando tecnología, ingeniería, socios y clientes finales en un modelo sólido, orientado al desempeño, capaz de viabilizar soluciones energéticas eficientes, confiables y sostenibles.", "Un ecosistema estructurado para el desarrollo, la comercialización, la implantación y la operación de sistemas de almacenamiento de energía (BESS).", "La red integra ingeniería especializada, cadena de suministro, capacitación continua, soporte técnico-comercial e incentivos por desempeño, lo que permite a los integradores entregar soluciones completas de eficiencia energética, respaldo de energía y gestión de demanda, con alto estándar técnico y previsibilidad de resultados."],
+    pillarsT: "Pilares del Ecosistema BESS",
+    pillars: [
+      { t: "Soluciones completas de almacenamiento de energía", d: "Proyectos BESS orientados a peak shaving (control y complemento de la demanda contratada), time shifting (reducción del horario punta), reducción del uso de diésel, respaldo energético y estabilización de la red (control de energía reactiva), con o sin integración a sistemas fotovoltaicos." },
+      { t: "Red de socios homologados", d: "Integradores certificados y clasificados por niveles, con responsabilidades técnicas bien definidas, criterios claros de actuación y estandarización de procesos." },
+      { t: "Capacitación técnica y comercial", d: "Programas estructurados de capacitación para dimensionamiento, comercialización, implantación y operación de sistemas BESS, elevando el nivel técnico de la red." },
+      { t: "Ingeniería y soporte especializado", d: "Apoyo continuo en la revisión y validación de proyectos, especificación técnica de las soluciones, puesta en marcha y acompañamiento dedicado al socio." },
+      { t: "Red de fabricantes homologados", d: "Portafolio completo de equipos para soluciones BESS con diferentes capacidades, que garantiza confiabilidad, estandarización, garantía y soporte técnico durante todo el ciclo de vida del proyecto." },
+      { t: "Modelo de incentivos por desempeño", d: "Comisiones y beneficios estructurados, vinculados a la certificación, al nivel del socio, a la calidad técnica de los proyectos y a los resultados entregados, promoviendo el crecimiento sostenible de la red." }
+    ],
+    netAlt: "Diagrama de la red BESS que conecta energía solar, industria, hospitales, comercio y movilidad eléctrica"
+  },
+  portfolio: {
+    title: "Portafolio", sum: "Conozca las soluciones y hable con el equipo.",
+    lead: "Conozca nuestro Portafolio de soluciones para Sistemas de Almacenamiento de Energía en Baterías (BESS):",
+    contactT: "Contacto",
+    contactP: "¿Le quedó alguna duda sobre el BESS, quiere descubrir cuál es la mejor solución de almacenamiento para la operación de su cliente o desea formar parte de nuestra Red BESS? ¡Cuente con nuestro equipo especializado y hable con nosotros por WhatsApp!",
+    qrPortAlt: "Código QR del portafolio de soluciones", qrContAlt: "Código QR para contacto por WhatsApp",
+    closing: "AMARA NET ZERO BRASIL - 2026"
+  }
+};

@@ -1,0 +1,243 @@
+/* Content in English */
+window.BESS = window.BESS || {};
+window.BESS.en = {
+  htmlLang: "en", locale: "en-US", name: "English",
+  meta: { title: "BESS E-book · Energy Storage Systems · Amara Net Zero Brasil", desc: "Interactive e-book on Battery Energy Storage Systems (BESS), by Amara Net Zero Brasil." },
+  ui: {
+    skip: "Skip to content", menu: "Menu", menuOpen: "Open side menu", menuClose: "Close side menu", contents: "Chapters",
+    searchPh: "Search the e-book", searchLabel: "Search the e-book", clear: "Clear", clearLabel: "Clear search",
+    resCount: "{n} results", resOne: "1 result", resFor: "Results for “{q}”", none: "No results for “{q}”. Try another term.",
+    minChars: "Type at least 2 letters.", resMore: "Showing the first {n} results. Refine your search to see others.",
+    pdf: "Download PDF", pdfTitle: "Download the e-book as a PDF (English)", share: "Share", copied: "Link copied", shareTitle: "BESS E-book · Amara Net Zero Brasil",
+    pending: "Link not set yet.", top: "Back to top", fontMinus: "Decrease font size", fontPlus: "Increase font size", fontReset: "Default font size", fontLabel: "Font",
+    contrast: "High contrast", lang: "Language", more: "More options", prev: "Previous chapter", next: "Next chapter", progress: "Reading progress",
+    chapter: "Chapter", read: "Read chapter", start: "Start", sources: "Source", inChapter: "in",
+    hotspotHint: "Select a component to locate it on the equipment.",
+    chart: "Chart", map: "Map", table: "Table", approx: "Approximate values, read from the e-book chart.", schematic: "Illustrative diagram, no numerical values.",
+    reduced: "With BESS", conventional: "Conventional", year: "Year", of: "of", showAll: "All", filterBy: "Filter by scenario", selectClient: "Client", scenario: "Scenario",
+    calcNote: "Illustrative calculator: enter your own values.", calcCharged: "Energy charged (kWh)", calcDischarged: "Energy discharged (kWh)", calcResult: "RTE", calcEmpty: "Enter both values", calcInvalid: "Discharged energy cannot be greater than charged energy.",
+    scan: "Scan the QR code or", clickHere: "click here", hours: "h", min: "min", loadChart: "Load curve over the day",
+    tapNote: "Tap or hover over the points.", printing: "Preparing…", footer: "Amara Net Zero Brasil · 2026", site: "amaranzero.com.br"
+  },
+  hero: {
+    tag: "E-BOOK", t1: "Energy", t2: "Storage", t3: "Systems",
+    sub: "Amara Net Zero Brasil’s guide for anyone who wants to understand, sell and deploy BESS.",
+    cta1: "Start reading", cta2: "Download PDF",
+    tiles: [
+      { v: "90%", l: "drop in lithium-ion battery costs over the last decade" },
+      { v: "US$ 115", l: "per kWh: average battery price in 2024" },
+      { v: "+450 GWh", l: "of new installations projected worldwide for 2026" },
+      { v: "72 GWh", l: "of estimated capacity in Brazil by 2034" }
+    ],
+    stamp: "Amara Net Zero Brasil · 2026"
+  },
+  idx: {
+    title: "Table of Contents", sum: "What you will find in this e-book.",
+    lead: "Energy Storage Systems, by Amara Net Zero Brasil. Each chapter can be read on its own: pick a topic below or simply scroll.",
+    items: [
+      { t: "About Us", s: ["Mission, Vision and Values", "National Presence", "International Presence"] },
+      { t: "Introduction", s: ["What is BESS?", "Mitigating Intermittency", "Reliability and Resilience", "Operational Optimization"] },
+      { t: "Components of a BESS", s: ["Battery Modules", "BMS", "PCS", "EMS", "Thermal Control System", "Container/Cabinet"] },
+      { t: "Market Context", s: ["BESS in the World and in Brazil: Where Are We and Where Are We Heading?", "Brazil: A Cauldron of Opportunities for BESS"] },
+      { t: "Energy Tariffs", s: ["Tariff Groups", "Peak Hours vs. Off-Peak Hours", "A4 Green", "A4 Blue", "How to Generate Savings with BESS?"] },
+      { t: "Types of Application", s: ["Time Shifting (Load shifting): Energy at the Right Time", "Peak Shaving – Cutting Demand Peaks", "Backup: Energy Security", "Replacing the Diesel Generator / Off-grid", "Reverse Power Flow / Zerogrid: Operating Without Exporting to the Grid", "Client x Scenario"] },
+      { t: "Technical Parameters", s: ["SoC (State of Charge)", "DoD (Depth of Discharge)", "SoH (State of Health)", "BOL (Begin of Life)", "EOL (End of Life)", "Life cycles", "C-Rate", "RTE (Round Trip Efficiency)"] },
+      { t: "BESS Network", s: ["Introduction", "Pillars of the BESS Ecosystem"] },
+      { t: "Portfolio", s: ["Discover the Solutions"] }
+    ]
+  },
+  sobre: {
+    title: "About Us", sum: "Who we are, what drives us and where we operate.",
+    lead: "We are a company with extensive experience in sustainable energy, strongly committed to the Energy Transition. We focus our activity on its main pillars:",
+    axes: [
+      { t: "Renewable Energy", d: "We bet on renewable energy as one of the pillars of the Energy Transition.", tags: ["Solar", "Wind", "Hydro"] },
+      { t: "Electrification", d: "Efficiency in electrical grids, as the “circulatory system” of energy, is essential to achieve decarbonization goals worldwide.", tags: ["Smart grids", "Telecommunications / Digitalization", "Electric mobility", "Zero emissions", "Energy efficiency"] },
+      { t: "Services for the Energy Transition", d: "Our knowledge of international logistics and materials inventory management for renewable solar, wind and telecommunications installations makes us a strategic ally with a global solution.", tags: [] }
+    ],
+    photoAlts: ["Technicians on a solar plant", "Power transmission tower in an open field", "Loading docks of a distribution center"],
+    mvvT: "Mission, Vision and Values",
+    mvvP: "We are driven by a strong commitment to the Energy Transition and a firm will to keep evolving, so as to be the ideal strategic partner in related projects, helping chart the course toward an environmentally emissions-neutral world by 2050.",
+    mission: { k: "Mission", q: "Our mission is to lead the energy transition to achieve a sustainable world.", a: "Beyond products & services" },
+    vision: { k: "Vision", q: "Our vision is to achieve a net-zero emissions world, NetZero, for future generations.", a: "NextGen" },
+    valuesP: "Our values: these are the principles that govern the company’s mission, vision and commitment to its employees, shareholders, customers and society at large. Our values are the foundation of our corporate culture:",
+    values: ["Creativity", "Respect for the environment", "Empathy", "Agility", "Teamwork", "Integrity", "Reliability"],
+    natT: "National Presence",
+    natP: ["With more than 26 years of history in Brazil, we have a team of 950 employees and extensive logistics infrastructure, including 300,000 m² of warehouses, 15 In House Distribution Centers and 3 company-owned Renewables DCs (BA, SP and RN).", "In addition, our presence in 13 states gives us in-depth knowledge of each market, allowing us to offer high-quality, safe services."],
+    natStats: [["+26", "years of history in Brazil"], ["950", "employees"], ["300,000 m²", "of warehouses"], ["15", "In House Distribution Centers"], ["3", "company-owned Renewables DCs (BA, SP and RN)"], ["13", "states"]],
+    sites: ["DC Feira de Santana - BA", "DC Cajamar - SP", "DC São José do Mipibú - RN", "Headquarters - Salvador", "Office - Recife", "Office - Barueri"],
+    siteAlts: ["Aerial view of the Feira de Santana DC", "Aerial view of the Cajamar DC", "Facade of the São José do Mipibú DC", "Headquarters building in Salvador", "Office building in Recife", "Office building in Barueri"],
+    intT: "International Presence",
+    intP: "Our presence in 11 countries allows us to respond to our clients’ domestic and international projects. This global experience also gives us in-depth knowledge of each market, allowing us to offer higher-quality, safer service without increasing costs.",
+    intStats: [["+2,200", "Employees worldwide"], ["+555,000 m²", "of storage in 11 countries"], ["+68 years", "Of international experience"]],
+    mapAlt: "World map showing Amara Net Zero’s presence"
+  },
+  intro: {
+    title: "Introduction", sum: "What a BESS is and why it changes energy operations.",
+    lead: "A Battery Energy Storage System (BESS) is a technology solution that stores electrical energy for later use.",
+    whatT: "What is BESS?",
+    what: ["BESS (Battery Energy Storage System) is a system that stores electrical energy for use at the most strategic moment. It works like an energy bank: it charges when there is excess generation or when the tariff is low, and discharges when demand is high or energy costs more.", "This ability to shift energy in time solves one of the biggest challenges of the modern power sector, especially given the rapid growth of intermittent renewable sources such as solar and wind.", "With BESS, flexibility and efficiency stop being abstract concepts and become concrete operational results."],
+    cards: [
+      { t: "Renewables integration", d: "BESS stabilizes sources such as solar and wind by storing the surplus energy generated in periods of high output and releasing it when generation is low or demand is high.", ex: "Example: storing solar energy during the day for use at night." },
+      { t: "Reliability and Safety", d: "BESS can act as a backup during grid failures, unexpected demand peaks or extreme weather events, significantly increasing the reliability of the power system.", ex: "Example: preventing blackouts in hospitals." },
+      { t: "Smart cost management", d: "It makes it possible to meet consumption peaks without switching on expensive, polluting sources such as thermal power plants, reducing operating costs and the carbon footprint.", ex: "" }
+    ],
+    photoAlts: ["Field of storage batteries next to a substation", "Building with solar panels on the facade", "Storage container with wind turbines in the background"]
+  },
+  comp: {
+    title: "Components of a BESS", sum: "The six elements that make up a storage system.",
+    lead: "Components of a BESS:",
+    items: [
+      { t: "Battery Modules", d: "Chemical energy storage units made up of lithium-ion cells (such as LFP). The chemistry is chosen according to the application, balancing energy density, service life, safety and cost." },
+      { t: "BMS (Battery Management System)", d: "The “brain” of the batteries. It monitors voltage, current, temperature and state of charge, ensuring safe operation and extending the system’s service life." },
+      { t: "PCS (Power Conversion System)", d: "Converts energy between the batteries’ direct current (DC) and the grid’s alternating current (AC), controlling the system’s charge and discharge flow." },
+      { t: "EMS (Energy Management System)", d: "The “conductor” of the BESS. It coordinates all subsystems, optimizes operation and integrates storage with the power grid and other energy sources." },
+      { t: "Thermal Control System", d: "Keeps the batteries at the ideal temperature through cooling or heating, ensuring safety, performance and longevity." },
+      { t: "Container/Cabinet", d: "Modular structure that houses all components, making transport, installation and system scalability easier." }
+    ],
+    rackAlt: "BESS cabinet with numbered components"
+  },
+  mercado: {
+    title: "Market Context", sum: "Falling costs, global growth and Brazil’s potential.",
+    lead: "The economic viability of Battery Energy Storage Systems (BESS) has been significantly driven by the sharp drop in battery prices, a phenomenon that has redefined the global energy landscape.",
+    p1: "Over the last decade, the cost of energy storage equipment, particularly lithium-ion batteries and, more specifically, Lithium Iron Phosphate (LFP) batteries, has plunged by about 90%. In 2024, lithium-ion battery prices fell by 20%, reaching an average of US$ 115/kWh. This unprecedented reduction has made BESS not only competitive but, in many cases, more economical than traditional alternatives for energy generation and management.",
+    chartT: "Li-ion battery prices over the years (Battery Pack, USD/kWh)",
+    chartNote: "Approximate values, read from the e-book chart. For 2024, the text states the average of US$ 115/kWh.",
+    chartAlt: "Line chart showing the drop in lithium-ion battery prices between 2010 and 2024",
+    unit: "USD/kWh",
+    p2: "Alongside the cost reduction, the battery sector is experiencing a surge of technological innovation, with new chemistries and designs emerging that promise to revolutionize energy storage even further. These innovations aim not only to improve safety and energy density but also to extend the durability and efficiency of the systems.",
+    worldT: "BESS in the World and in Brazil: Where Are We and Where Are We Heading?",
+    world: ["Worldwide, battery energy storage capacity continues to grow exponentially, with new installations estimated at about 315 GWh in 2025 and projections above 450 GWh in 2026.", "Countries such as the US, China and the European Union lead investment in this sector, driven by their ambitious energy transition targets and the pursuit of greater grid resilience. This global movement reflects the recognition of the strategic importance of BESS for the stability and sustainability of modern power grids."],
+    worldStats: [["315 GWh", "of new installations estimated in 2025"], ["+450 GWh", "projected for 2026"]],
+    barsT: "Installed BESS Capacity by Country (GWh) 2024",
+    countries: ["China", "USA", "United Kingdom", "Australia", "Chile", "Italy", "Ireland", "Saudi Arabia", "South Africa", "South Korea", "Brazil"],
+    srcLabel: "Source",
+    mapAlt: "World map with highlighted countries",
+    brT: "Brazil: A Cauldron of Opportunities for BESS",
+    br: ["Brazil, although still at an early stage of development in this segment, shows significant potential for BESS adoption and expansion. Estimates indicate that the country could reach about 72 GWh of installed capacity by 2034, which would represent investments of around R$ 80 billion.", "Demand for BESS in Brazil grew 89% in 2024 and is expected to move R$ 22.5 billion by 2030. The country accumulated 0.685 GWh of installed capacity in 2024, with 70% of the systems serving isolated areas, showing the versatility and the need for this technology in different contexts."],
+    brStats: [["72 GWh", "of estimated installed capacity by 2034"], ["R$ 80 billion", "in estimated investments"], ["+89%", "growth in demand in 2024"], ["R$ 22.5 billion", "expected to move by 2030"], ["0.685 GWh", "of installed capacity in 2024"], ["70%", "of systems serving isolated areas"]],
+    brMapAlt: "Map of Brazil with storage blocks by state",
+    illus: "*Illustrative image only.",
+    factorsP: "The current moment is favorable for investing in BESS in Brazil, backed by several factors that create an environment of unprecedented opportunities.",
+    factors: [
+      { t: "Global Decarbonization Targets", d: "International pressure for clean energy alternatives." },
+      { t: "Accelerated Cost Reduction", d: "Continuous decline in battery costs." },
+      { t: "Difficulties in Power Generation", d: "Limitations such as curtailment, reverse power flow, zero export, etc." },
+      { t: "Continuous Innovation", d: "Even more efficient and affordable BESS." },
+      { t: "Rising Energy Tariffs", d: "Higher energy costs speed up the system’s payback once BESS is deployed." },
+      { t: "Peak and Off-Peak Hours", d: "The tariff difference between the hours creates a real savings opportunity." }
+    ],
+    factorAlts: ["Glass globe on moss", "Stacked coins spelling the word COST", "Technology icons on a dark background", "Transmission lines at dusk", "Person holding a light bulb in front of a laptop", "Close-up of a clock"]
+  },
+  tarifas: {
+    title: "Energy Tariffs", sum: "Tariff groups, peak hours and where the savings are.",
+    lead: "Brazil’s power sector tariff regulation, established by ANEEL, divides consumers into Group A (high voltage) and Group B (low voltage), each with specific tariff modalities that directly affect the economic viability of energy storage projects.",
+    groupsT: "Tariff Groups",
+    tA: "Group A", tAd: "Consumers served at medium (MT) and high voltage (AT) (> 2.3 kV)",
+    rowsA: [["A1", "For voltage levels of 230 kV or higher;"], ["A2", "For voltage levels from 88 to 138 kV;"], ["A3", "For a voltage level of 69 kV;"], ["A3a", "For voltage levels from 30 to 44 kV;"], ["A4", "For voltage levels from 2.3 to 25 kV;"], ["AS", "For underground systems."]],
+    tB: "Group B", tBd: "Consumers served at low voltage (BT) (< 2.3 kV)",
+    rowsB: [["B1", "Residential and low-income residential;"], ["B2", "Rural and rural electrification cooperatives;"], ["B3", "Other classes;"], ["B4", "Public lighting."]],
+    colSub: "Subgroup", colDesc: "Description",
+    hpT: "Peak Hours vs. Off-Peak Hours",
+    hpP: "Electricity tariffs in Brazil are not uniform throughout the day for some groups of consumers. To reflect the different levels of demand on the power system, ANEEL establishes two distinct pricing periods: peak hours (HP) and off-peak hours (HFP).",
+    hp: { t: "Peak Hours (HP)", d: "Corresponds to the interval with the highest tariff. It covers 3 consecutive hours per day, when system demand is highest, usually between 6 p.m. and 9 p.m. or between 5 p.m. and 8 p.m., depending on the load curve defined by each distributor. This period does not apply on Saturdays, Sundays and national holidays." },
+    hfp: { t: "Off-Peak Hours (HFP)", d: "Covers all the other hours of the day, that is, the periods that do not fall within the peak and intermediate hours." },
+    hpCtl: "Peak window", hpOpt: ["6 p.m. to 9 p.m.", "5 p.m. to 8 p.m."], hpLegendHP: "Peak hours", hpLegendHFP: "Off-peak hours", hpNote: "Window defined by each distributor.",
+    a4P: "Battery energy storage systems (BESS) have a direct, strategic relationship with Group A tariffs, especially the A4 Green modality and, in some cases, A4 Blue, widely used by consumers connected at medium voltage.",
+    verde: { t: "A4 Green", d: "Has a single demand tariff, regardless of the time of day. The difference lies in consumption: energy used during peak hours is significantly more expensive than during off-peak hours." },
+    azul: { t: "A4 Blue", d: "Has distinct demand tariffs for peak and off-peak hours, in addition to differentiation in consumption as well. It offers more flexibility for operations that can manage their demand strategically." },
+    cmpK: ["Demand", "Consumption"],
+    cmpV: [["A single tariff, regardless of the time of day.", "Distinct tariffs for peak and off-peak hours."], ["Energy at peak hours costs significantly more than off-peak.", "There is also differentiation in consumption."]],
+    verdeAlt: "Chart of the A4 Green tariff showing demand throughout the day",
+    econT: "How to Generate Savings with BESS?",
+    econP: "Store energy during off-peak hours (reduced tariff) and use it during peak hours.",
+    econR: "The result is twofold:", econItems: ["Reduction in registered demand", "Elimination of consumption in the most expensive period"], econEnd: "Real savings, every month.",
+    mapCap: "HP-HFP difference, A4 Green (R$/kWh)", mapAlt: "Map of Brazil showing the tariff difference between peak and off-peak hours in the A4 Green modality", legendAlt: "Color scale of the HP-HFP difference, from 0.5 to 3.5 R$/kWh"
+  },
+  aplic: {
+    title: "Types of Application", sum: "Six ways to put storage to work.",
+    lead: "It is important to stress that energy storage on its own enables a variety of applications in different scenarios.",
+    intro: ["What if you could choose when to consume energy?", "Storage systems remove the obligation to consume instantly.", "The energy generated, or purchased, is kept until the most strategic moment: when the tariff is highest, when demand spikes, or when the grid fails."],
+    mainT: "There are many applications. Here are the main ones:",
+    mains: ["Time shifting", "Peak shaving", "Diesel generator replacement / off grid", "Backup", "Reverse power flow / zero grid"],
+    photoAlt: "Field of battery containers",
+    tsT: "Time Shifting: Energy at the Right Time",
+    ts: ["The concept of time shifting (also known as load shifting or energy arbitrage) is, broadly speaking, moving the use of energy to another time, whenever convenient.", "Ideal for Group A consumers, who operate with differentiated tariffs between peak and off-peak hours — a difference that can reach 3, 5 or even 8 times depending on the distributor.", "The strategy is simple: charge the batteries during off-peak hours, when energy is cheaper, and discharge them during peak hours, when the cost per kWh soars. This way, you meet your internal demand without having to buy energy from the utility at the most expensive time of day."],
+    tsStats: [["3×, 5× or 8×", "possible difference between the peak and off-peak tariff, depending on the distributor"]],
+    tsWorkdays: "Weekdays", tsPeak: "Peak", tsOff: "Off-peak", tsCharge: "Charge the BESS", tsDischarge: "Discharge the BESS",
+    tsSteps: [["Off-Peak →", "the BESS charges energy."], ["Peak Hours →", "the BESS discharges energy for consumption."], ["Result →", "significant reduction in electricity costs."]],
+    tsToggleA: "Conventional", tsToggleB: "With BESS", tsCapA: "Conventional: peak consumption is bought from the utility at the highest cost ($$$).", tsCapB: "With BESS: it charges off-peak and discharges at peak, without buying energy at the most expensive time.",
+    psT: "Peak Shaving – Cutting Demand Peaks",
+    ps: ["The solution smooths out energy peaks that occur over short periods, ensuring that the contracted demand is not exceeded and avoiding extra costs on the energy bill.", "Charging during low-demand hours and discharging at peak moments. Ideal for operations with equipment that generates high demand for short periods — such as motor starts or machines running at specific times — preventing those peaks from raising your bill.", "The reason for using this solution is, in the short term, to avoid paying penalties for exceeding demand and, in the medium term, to avoid having to increase the contracted demand in kW at the consumer unit."],
+    psContract: "Contracted demand", psMax: "Maximum", psBESS: "BESS", psToggleA: "Without BESS", psToggleB: "With BESS",
+    psCapA: "Without BESS: the peak exceeds the contracted demand.", psCapB: "With BESS: the system supplies the excess power and demand stays within the contracted level.",
+    psSteps: [["Continuously monitors the installation’s demand."], ["When a peak above the contracted level occurs, the system kicks in."], ["Supplies the excess power, preventing overruns."], ["Protects against penalties for excess demand."]],
+    bkT: "Backup: Energy Security",
+    bk: ["Backup systems are simpler to understand and basically consist of supplying electricity during outages and/or fluctuations from the utility.", "Guaranteed energy even when the grid fails. Ideal for hospitals, industries, supermarkets, restaurants and any operation where a power outage means risk or financial loss. Integration with a photovoltaic system further extends the backup’s autonomy.", "Many of them look to diesel generator solutions for these situations, but battery storage systems can be an excellent alternative from an economic and environmental standpoint."],
+    bkPoints: ["Power supply during grid failures.", "Critical for sectors such as hospitals and data centers.", "A cleaner and more economical alternative."],
+    ogT: "Replacing the Diesel Generator / Off-grid",
+    og: ["Isolated consumer units — with no access to, or only precarious supply from, the utility — often depend on diesel generators. This is the case for rural properties, irrigation systems and operations in remote areas.", "The problem? Diesel means high cost, complex logistics and a significant environmental footprint.", "The solution is to integrate solar power, battery storage and the existing generator into a smart hybrid system. Diesel then acts only as an emergency backup, while photovoltaic power and batteries take over daily operation."],
+    ogGainsT: "The gains are immediate:",
+    ogGains: ["Significant reduction in fuel consumption;", "An end to frequent fuel transport to hard-to-reach locations;", "Lower operating and maintenance costs;", "Clean energy that adds value to the final product."],
+    ogAgro: "For agribusiness, this advantage goes beyond savings: products made with renewable energy gain competitiveness in markets that are increasingly demanding on sustainability.",
+    ogAlt: "Illustration of a farm with solar panels and a BESS",
+    zgT: "Reverse Power Flow / Zerogrid: Operating Without Exporting to the Grid",
+    zgP: "In recent months, an obstacle has become common: utilities alleging curtailment or reverse power flow when access is requested for new photovoltaic plants — limiting or even making projects unfeasible.",
+    zgTabs: ["The obstacle", "Zerogrid", "With BESS"],
+    zgText: ["In some cases, the utility prevents the installation of new PV plants because there is not enough load in the region to absorb the energy.", "In these situations, zerogrid prevents export, serving only the unit’s instantaneous consumption and limiting energy generation.", "With BESS, on the other hand, the surplus that was previously wasted is stored for later use, increasing the system’s efficiency and ensuring backup power in the event of grid failures."],
+    zgLabels: { gen: "PV generation", load: "Consumption", grid: "Grid", bat: "Battery", surplus: "Surplus", blocked: "No export", stored: "Stored" },
+    ccT: "Client x Scenario",
+    ccP: "Select a scenario to see which client profiles it serves.",
+    clients: [
+      { k: "agro", t: "Agro", s: ["diesel", "rede"] },
+      { k: "ind", t: "Industry/Services", s: ["rede", "qualidade", "ts", "zero", "frota"] },
+      { k: "mob", t: "Mobility", s: [], extra: ["Commerce", "Public transport", "EV charging stations"] },
+      { k: "util", t: "Utilities", s: ["anc", "rede"] }
+    ],
+    scenarios: { diesel: "Diesel Reduction (Off-Grid)", rede: "Grid Infrastructure Issues", qualidade: "Power Quality", ts: "Time Shifting", zero: "Solar ZeroGrid/Self-generation", frota: "Electric fleet charger", anc: "Ancillary Services" },
+    clientAlts: { agro: "Tractor in a field at sunrise", ind: "Worker in a metalworking plant", mob: "Electric vehicle charging", util: "Icons of homes and services on a blue background" }
+  },
+  param: {
+    title: "Technical Parameters", sum: "The indicators for comparing and choosing a system.",
+    lead: "How to evaluate a BESS?",
+    p: ["Not every battery is the same — and choosing the right system requires understanding the indicators that define its performance, durability and financial return.", "Knowing these metrics is essential to compare solutions and make safe decisions."],
+    defs: [
+      { t: "SoC", e: "State of Charge", d: "Current level of stored energy (%)." },
+      { t: "DoD", e: "Depth of Discharge", d: "Percentage of the total stored energy capacity that can be used (%)." },
+      { t: "SoH", e: "State of Health", d: "Ratio between the battery’s maximum charge and its nominal capacity." },
+      { t: "BOL", e: "Begin of Life", d: "Storage capacity at the start of service life." },
+      { t: "EOL", e: "End of Life", d: "Storage capacity at the end of service life." },
+      { t: "Life cycles", e: "", d: "Total number of charge/discharge cycles until EOL." }
+    ],
+    crT: "C-Rate",
+    crP: "The C-rate indicates the speed at which a battery is charged or discharged relative to its nominal capacity:",
+    crFormulaL: "C-rate", crFormulaN: "Maximum instantaneous power", crFormulaD: "Stored energy (kWh)",
+    crEx: "Example: a rate of 0.25C indicates a full charge/discharge in 4 hours.",
+    crAxisX: "Time", crAxisY: "Battery charge", crFull: "full charge/discharge in", crPick: "Rate",
+    rteT: "RTE (Round Trip Efficiency)",
+    rteP: "Represents the efficiency of the full charge and discharge cycle, including all internal losses and DC/AC conversions.",
+    rteL: "RTE(%)", rteN: "Discharged Energy", rteD: "Charged Energy"
+  },
+  rede: {
+    title: "BESS Network", sum: "The ecosystem connecting integrators, manufacturers and clients.",
+    lead: "The future of energy for your business — revolutionize your energy: cut costs, ensure stability and lead in sustainability with Battery Energy Storage Systems (BESS).",
+    p: ["The Net Zero BESS Network positions itself as a platform that accelerates the energy storage market, connecting technology, engineering, partners and end customers in a robust, performance-driven model capable of enabling efficient, reliable and sustainable energy solutions.", "A structured ecosystem for the development, commercialization, deployment and operation of energy storage systems (BESS).", "The network brings together specialized engineering, supply chain, continuous training, technical and commercial support, and performance-based incentives, enabling integrators to deliver complete energy efficiency, backup power and demand management solutions, with a high technical standard and predictable results."],
+    pillarsT: "Pillars of the BESS Ecosystem",
+    pillars: [
+      { t: "Complete energy storage solutions", d: "BESS projects aimed at peak shaving (control and complement of contracted demand), time shifting (reduction of peak-hour use), reduced diesel use, energy backup and grid stabilization (reactive power control), with or without integration with photovoltaic systems." },
+      { t: "Network of approved partners", d: "Certified integrators classified by level, with well-defined technical responsibilities, clear rules of engagement and standardized processes." },
+      { t: "Technical and commercial training", d: "Structured training programs for sizing, selling, deploying and operating BESS, raising the technical level of the network." },
+      { t: "Specialized engineering and support", d: "Ongoing support in project review and validation, technical specification of solutions, commissioning and dedicated follow-up for the partner." },
+      { t: "Network of approved manufacturers", d: "A complete equipment portfolio for BESS solutions with different capacities, ensuring reliability, standardization, warranty and technical support throughout the project life cycle." },
+      { t: "Performance-based incentive model", d: "Structured commissions and benefits tied to certification, partner level, the technical quality of projects and the results delivered, promoting the network’s sustainable growth." }
+    ],
+    netAlt: "Diagram of the BESS network connecting solar power, industry, hospitals, commerce and electric mobility"
+  },
+  portfolio: {
+    title: "Portfolio", sum: "Discover the solutions and talk to the team.",
+    lead: "Discover our Portfolio of solutions for Battery Energy Storage Systems (BESS):",
+    contactT: "Contact",
+    contactP: "Do you have any questions about BESS, want to find out which storage solution is best for your client’s operation, or would like to join our BESS Network? Count on our specialized team and talk to us on WhatsApp!",
+    qrPortAlt: "QR code for the solutions portfolio", qrContAlt: "QR code for contact via WhatsApp",
+    closing: "AMARA NET ZERO BRASIL - 2026"
+  }
+};
