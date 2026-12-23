@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-book BESS · Sistemas de Armazenamento de Energia · Amara Net Zero Brasil</title>
+  <meta name="description" content="E-book interativo sobre Sistemas de Armazenamento de Energia em Baterias (BESS), da Amara Net Zero Brasil.">
+  <meta name="theme-color" content="#00953B">
+  <link rel="preload" href="fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lato-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="img/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="ui.skip">Ir para o conteúdo</a>
+
+  <header class="topbar" id="topbar">
+    <button type="button" class="icon-btn" id="menuBtn" data-action="menu" aria-controls="side" aria-expanded="true" data-i18n-attr="title:ui.menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    </button>
+    <a class="brand" href="#hero" aria-label="E-book BESS · Amara Net Zero">
+      <img src="img/logo.webp" alt="Amara Net Zero"><span>E-book BESS</span>
+    </a>
+
+    <div class="search" id="searchHost" role="search">
+      <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="searchInput" type="text" enterkeyhint="search" autocomplete="off" spellcheck="false" data-i18n-attr="placeholder:ui.searchPh;aria-label:ui.searchLabel">
+      <button type="button" class="s-clear" data-action="clear" data-i18n="ui.clear" data-i18n-attr="aria-label:ui.clearLabel">Limpar</button>
+      <span class="sr-only" id="searchStatus" aria-live="polite"></span>
+    </div>
+
+    <div class="tools">
+      <button type="button" class="icon-btn search-toggle" data-action="search-toggle" data-i18n-attr="aria-label:ui.searchLabel;title:ui.searchLabel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <div class="lang" role="group" data-i18n-attr="aria-label:ui.lang">
+        <button type="button" data-lang="pt" aria-pressed="true" lang="pt" aria-label="Português" title="Português">PT</button>
+        <button type="button" data-lang="es" aria-pressed="false" lang="es" aria-label="Español" title="Español">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English" title="English">EN</button>
+      </div>
+      <a class="btn-pdf hide-m" href="pdf/ebook-bess-pt.pdf" download data-pdf>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span data-i18n="ui.pdf">Baixar PDF</span>
+      </a>
+      <button type="button" class="icon-btn hide-m" data-action="share" data-i18n-attr="aria-label:ui.share;title:ui.share">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
+      </button>
+      <div class="fontctl hide-m" role="group" data-i18n-attr="aria-label:ui.fontLabel">
+        <button type="button" class="icon-btn" data-action="font-minus" data-i18n-attr="aria-label:ui.fontMinus;title:ui.fontMinus"><span class="fa sm" aria-hidden="true">A</span></button>
+        <button type="button" class="icon-btn" data-action="font-plus" data-i18n-attr="aria-label:ui.fontPlus;title:ui.fontPlus"><span class="fa lg" aria-hidden="true">A</span></button>
+      </div>
+      <button type="button" class="icon-btn hide-m" data-action="contrast" aria-pressed="false" data-i18n-attr="aria-label:ui.contrast;title:ui.contrast">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16" /><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+      <div class="more" id="more">
+        <button type="button" class="icon-btn" data-action="more" aria-expanded="false" aria-controls="morePop" data-i18n-attr="aria-label:ui.more;title:ui.more">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg>
+        </button>
+        <div class="menu-pop" id="morePop">
+          <a class="btn-pdf" href="pdf/ebook-bess-pt.pdf" download data-pdf>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span data-i18n="ui.pdf">Baixar PDF</span>
+          </a>
+          <div class="row">
+            <button type="button" class="icon-btn" data-action="share"><span data-i18n="ui.share">Compartilhar</span></button>
+            <button type="button" class="icon-btn" data-action="contrast" aria-pressed="false"><span data-i18n="ui.contrast">Alto contraste</span></button>
+          </div>
+          <div class="row">
+            <button type="button" class="icon-btn" data-action="font-minus" data-i18n-attr="aria-label:ui.fontMinus"><span class="fa sm" aria-hidden="true">A</span></button>
+            <button type="button" class="icon-btn" data-action="font-reset" data-i18n-attr="aria-label:ui.fontReset;title:ui.fontReset"><span class="fa" aria-hidden="true">A</span></button>
+            <button type="button" class="icon-btn" data-action="font-plus" data-i18n-attr="aria-label:ui.fontPlus"><span class="fa lg" aria-hidden="true">A</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="progress" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-i18n-attr="aria-label:ui.progress"><i id="progress"></i></div>
+  </header>
+
+  <div class="results" id="results" role="region" aria-label="Resultados"></div>
+
+  <nav class="side" id="side" data-i18n-attr="aria-label:ui.contents">
+    <h2 data-i18n="ui.contents">Capítulos</h2>
+    <ul class="toc" id="toc"></ul>
+  </nav>
+  <div class="scrim" data-action="menu" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="hero"></section>
+    <div id="chapters"></div>
+    <footer class="foot" id="foot"></footer>
+  </main>
+
+  <button type="button" class="top-btn" id="topBtn" data-action="top" data-i18n-attr="aria-label:ui.top;title:ui.top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6"/></svg>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:90px 24px;font:16px/1.6 sans-serif">Este e-book interativo requer JavaScript. Baixe a versão em PDF: <a href="pdf/ebook-bess-pt.pdf">PT</a> · <a href="pdf/ebook-bess-es.pdf">ES</a> · <a href="pdf/ebook-bess-en.pdf">EN</a>.</p></noscript>
+
+  <script src="js/dims.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/content-pt.js"></script>
+  <script src="js/content-es.js"></script>
+  <script src="js/content-en.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
