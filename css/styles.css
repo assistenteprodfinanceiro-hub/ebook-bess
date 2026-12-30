@@ -626,4 +626,4 @@ table.t caption small{display:block;font-weight:400;opacity:.95;font-size:.86rem
 @media (max-width:640px){.stats.six{grid-template-columns:repeat(2,1fr)}}
 .chapter h2.ch-title{max-width:22ch}
 .bar-row .v.out{color:var(--ink)}
-#s-ts>p{max-width:none}
+:root{--measure:none}
