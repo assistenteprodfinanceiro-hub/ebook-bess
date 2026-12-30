@@ -626,9 +626,4 @@ table.t caption small{display:block;font-weight:400;opacity:.95;font-size:.86rem
 @media (max-width:640px){.stats.six{grid-template-columns:repeat(2,1fr)}}
 .chapter h2.ch-title{max-width:22ch}
 .bar-row .v.out{color:var(--ink)}
-@media (min-width:900px){
-  #s-ts{display:grid;grid-template-columns:minmax(0,1fr) 240px;column-gap:32px}
-  #s-ts>*{grid-column:1/-1}
-  #s-ts>p{grid-column:1}
-  #s-ts>.stats{grid-column:2;grid-row:2/span 3;align-self:center;margin:0}
-}
+#s-ts>p{max-width:none}
